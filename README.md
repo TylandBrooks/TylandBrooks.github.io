@@ -1,4 +1,4 @@
-# [Your Name] - Data Analysis Portfolio
+# Tyland Brooks - Data Analysis Portfolio
 
 Welcome! This repository contains the complete template for a professional, one-page data analysis portfolio website, hosted for free on GitHub Pages.
 
@@ -15,7 +15,7 @@ This portfolio is designed to demonstrate skills in:
 This template is set up to showcase your best work. You can easily customize the project cards in the `index.html` file.
 
 ### Project Title One
-*A brief description of your project, the tools used, and the key insights derived.*
+*Customer Churn Analysis in Tableau*
 
 ### Project Title Two
 *A brief description of your project, the tools used, and the key insights derived.*
